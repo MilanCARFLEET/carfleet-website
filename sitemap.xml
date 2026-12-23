@@ -1,9 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://carfleetchile.cl/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-hero-frontal-vertical-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-equipo-tecnicos-uniforme-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-pulido-rupes-correccion-pintura-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-aplicacion-gyeon-pure-pintura-1600.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://carfleetchile.cl/detailing-corporativo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-hero-ford-f150-3cuartos-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-hero-frontal-vertical-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-editorial-f150-lateral-vertical-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-equipo-tecnicos-uniforme-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-marca-espalda-taller-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-taller-proceso-general-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-pulido-rupes-correccion-pintura-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-pulido-flex-logo-vertical-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-acabado-microfibra-f150-xlt-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-productos-gyeon-ceramico-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-gota-sellador-ceramico-macro-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-aplicacion-gyeon-pure-pintura-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-detallado-cromo-foco-frontal-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-detallado-espejo-cromado-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-cepillado-neumatico-bfgoodrich-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-limpieza-llanta-cepillo-taller-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-resultado-llanta-cromada-vertical-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-interior-espuma-volante-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-interior-limpieza-tablero-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://carfleetchile.cl/img/detailing/carfleet-interior-extraccion-tapiz-1600.webp</image:loc></image:image>
   </url>
 </urlset>

@@ -22,10 +22,15 @@
 <meta property="og:title" content="CarFleet Chile — Lavado de Camiones, Detailing y Limpieza para Empresas">
 <meta property="og:description" content="Tu partner en lavado de camiones y flotas, detailing corporativo, limpieza premium a domicilio y limpieza industrial. Vamos donde está tu flota, 24/7 en la Región Metropolitana.">
 <meta property="og:site_name" content="CarFleet">
+<meta property="og:image" content="https://carfleetchile.cl/img/og-carfleet.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ford F-150 con detailing completo realizado por CarFleet">
 <meta property="og:locale" content="es_CL">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://carfleetchile.cl/img/og-carfleet.jpg">
 <meta name="twitter:title" content="CarFleet Chile — Lavado de Camiones y Flotas B2B">
 <meta name="twitter:description" content="Tu partner en lavado de camiones, detailing corporativo, limpieza premium a domicilio y limpieza industrial en Santiago.">
 
@@ -44,7 +49,7 @@
   "url": "https://carfleetchile.cl",
   "telephone": "+56964788588",
   "email": "contacto.carfleet@gmail.com",
-  "image": "https://carfleetchile.cl/favicon.svg",
+  "image": "https://carfleetchile.cl/img/og-carfleet.jpg",
   "priceRange": "$$",
   "currenciesAccepted": "CLP",
   "address": {
@@ -68,7 +73,7 @@
     "name": "Servicios CarFleet",
     "itemListElement": [
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Lavado de camiones y flotas"}},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Detailing corporativo"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Detailing corporativo","url":"https://carfleetchile.cl/detailing-corporativo"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpieza premium a domicilio"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpieza industrial"}}
     ]
@@ -82,6 +87,7 @@
   "mainEntity": [
     {"@type":"Question","name":"¿Hacen lavado de camiones a domicilio?","acceptedAnswer":{"@type":"Answer","text":"Sí. Somos un servicio móvil: vamos donde está tu flota, en toda la Región Metropolitana, en el turno que mejor te acomode."}},
     {"@type":"Question","name":"¿Trabajan de noche o de madrugada?","acceptedAnswer":{"@type":"Answer","text":"Sí. Nos adaptamos a tus turnos, incluso de madrugada, para no frenar tu operación."}},
+    {"@type":"Question","name":"¿Qué incluye el detailing corporativo?","acceptedAnswer":{"@type":"Answer","text":"Corrección de pintura, protección cerámica, limpieza de llantas y cromados, y detailing interior. Lo adaptamos a cada vehículo y a la flota de tu empresa."}},
     {"@type":"Question","name":"¿Qué servicios ofrece CarFleet?","acceptedAnswer":{"@type":"Answer","text":"Lavado de camiones y flotas, detailing corporativo, limpieza premium a domicilio y limpieza industrial para empresas."}},
     {"@type":"Question","name":"¿Atienden empresas con flotas grandes?","acceptedAnswer":{"@type":"Answer","text":"Sí. Diseñamos cada operación a la medida de tu flota, sin importar su tamaño, con un mismo estándar de calidad."}},
     {"@type":"Question","name":"¿En qué parte de Santiago operan?","acceptedAnswer":{"@type":"Answer","text":"Operamos en toda la Región Metropolitana, a domicilio, donde se encuentre tu flota o vehículo."}}
@@ -396,6 +402,43 @@
   .hero-anim.d1{animation-delay:.05s}.hero-anim.d2{animation-delay:.2s}.hero-anim.d3{animation-delay:.35s}.hero-anim.d4{animation-delay:.5s}
   @keyframes rise{to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.hero-anim{opacity:1;transform:none;animation:none}}
+  /* ---------- PHOTOS (shared) ---------- */
+  [id]{scroll-margin-top:76px}
+  .ph{position:relative;overflow:hidden;border-radius:16px;background:#12151c;margin:0}
+  .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .ph:hover img{transform:scale(1.045)}
+  .ph figcaption{position:absolute;left:12px;bottom:12px;font-family:"Archivo",sans-serif;font-weight:700;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(12,14,19,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:.42rem .68rem;border-radius:8px;border:1px solid rgba(255,255,255,.14)}
+  .ph figcaption::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:.55em;vertical-align:1px}
+  .ph a{display:block;width:100%;height:100%}
+
+  /* ---------- DETAILING band (home) ---------- */
+  .svc-link{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;font-weight:600;font-size:.92rem;color:var(--red);transition:gap .25s}
+  .svc-link svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2}
+  .svc-link:hover{gap:.8rem}
+  .det{background:var(--ink-bg);color:#fff;position:relative;overflow:hidden;border-top:1px solid rgba(232,38,29,.4);border-bottom:1px solid rgba(232,38,29,.4)}
+  .det::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 88% 0%,rgba(232,38,29,.2),transparent 62%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,34px 34px,34px 34px;-webkit-mask:linear-gradient(180deg,#000,transparent 85%);mask:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+  .det .wrap{position:relative}
+  .det-head{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,64px);align-items:end}
+  @media (max-width:880px){.det-head{grid-template-columns:1fr}}
+  .det h2{font-size:clamp(2.1rem,5vw,3.6rem);font-weight:900;margin-top:1rem;color:#fff;letter-spacing:-.03em}
+  .det .lead{color:#b4bcc8;font-size:1.06rem}
+  .det-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .det-mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,clamp(110px,15vw,190px));gap:12px;margin-top:clamp(36px,5vw,56px)}
+  .det-mosaic .t1{grid-column:1;grid-row:1/4}
+  .det-mosaic .t2{grid-column:1;grid-row:4}
+  .det-mosaic .t3{grid-column:2;grid-row:1/3}
+  .det-mosaic .t4{grid-column:3;grid-row:1/3}
+  .det-mosaic .t5{grid-column:2;grid-row:3/5}
+  .det-mosaic .t6{grid-column:3;grid-row:3/5}
+  @media (max-width:700px){
+    .det-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:clamp(130px,38vw,190px);gap:10px}
+    .det-mosaic .t1{grid-column:1/3;grid-row:auto/span 2}
+    .det-mosaic .t2{grid-column:1/3;grid-row:auto}
+    .det-mosaic .t3,.det-mosaic .t4,.det-mosaic .t5,.det-mosaic .t6{grid-column:auto;grid-row:auto}
+    .det-mosaic .ph figcaption{font-size:.56rem;letter-spacing:.08em;padding:.32rem .5rem;left:8px;bottom:8px;white-space:nowrap}
+  }
+  .det-chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(26px,4vw,40px)}
+  .det-chips span{font-family:"Archivo",sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#d6dbe3;border:1px solid var(--line-dark-2);border-radius:100px;padding:.55rem .95rem;background:rgba(255,255,255,.04)}
 </style>
 
 <header class="nav" id="nav">
@@ -406,6 +449,7 @@
     </a>
     <nav class="links" id="navlinks">
       <a href="#servicios">Servicios</a>
+      <a href="/detailing-corporativo">Detailing</a>
       <a href="#partner">Partner</a>
       <a href="#nosotros">Nosotros</a>
       <a href="#clientes">Clientes</a>
@@ -423,6 +467,7 @@
   <button class="mm-close" id="mmclose" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg></button>
   <div class="mm-inner">
     <a href="#servicios">Servicios</a>
+    <a href="/detailing-corporativo">Detailing</a>
     <a href="#partner">Partner</a>
     <a href="#nosotros">Nosotros</a>
     <a href="#clientes">Clientes</a>
@@ -489,6 +534,7 @@
           <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Inspección y preparación de entrega (PDI)</li>
           <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Cuidado de vehículos ejecutivos y de colección</li>
         </ul>
+        <a class="svc-link" href="/detailing-corporativo">Ver trabajos de detailing <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
 
       <div class="svc-card reveal">
@@ -513,6 +559,36 @@
         </ul>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- DETAILING (fotos) -->
+<section class="sec det" id="detailing">
+  <div class="wrap">
+    <div class="det-head reveal">
+      <div>
+        <span class="eyebrow on-dark">Detailing corporativo</span>
+        <h2>Cuando el acabado importa, <span class="red">cada detalle cuenta.</span></h2>
+      </div>
+      <div>
+        <p class="lead">Corrección de pintura, protección cerámica, llantas, cromados e interior. Trabajamos vehículo por vehículo, con productos profesionales y el mismo protocolo en cada entrega.</p>
+        <div class="det-cta">
+          <a class="btn btn-primary" href="/detailing-corporativo">Ver detailing corporativo <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-ghost-light" href="https://wa.me/56964788588?text=Hola%2C%20quiero%20cotizar%20detailing%20corporativo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z" stroke-linejoin="round"/></svg> Cotizar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="det-mosaic reveal">
+      <figure class="ph t1"><img src="/img/detailing/carfleet-hero-frontal-vertical-1024.webp" srcset="/img/detailing/carfleet-hero-frontal-vertical-640.webp 480w, /img/detailing/carfleet-hero-frontal-vertical-1024.webp 720w, /img/detailing/carfleet-hero-frontal-vertical-1600.webp 1100w" sizes="(max-width:700px) 100vw, 33vw" width="720" height="1080" alt="Frente de una Ford F-150 roja tras un detailing corporativo de CarFleet" loading="lazy" decoding="async"><figcaption>Resultado</figcaption></figure>
+      <figure class="ph t2"><img src="/img/detailing/carfleet-equipo-tecnicos-uniforme-1024.webp" srcset="/img/detailing/carfleet-equipo-tecnicos-uniforme-640.webp 640w, /img/detailing/carfleet-equipo-tecnicos-uniforme-1024.webp 1024w, /img/detailing/carfleet-equipo-tecnicos-uniforme-1600.webp 1600w" sizes="(max-width:700px) 100vw, 33vw" width="1024" height="576" alt="Equipo técnico de CarFleet junto a una Ford F-150 detallada" loading="lazy" decoding="async"><figcaption>El equipo</figcaption></figure>
+      <figure class="ph t3"><img src="/img/detailing/carfleet-pulido-rupes-correccion-pintura-1024.webp" srcset="/img/detailing/carfleet-pulido-rupes-correccion-pintura-640.webp 640w, /img/detailing/carfleet-pulido-rupes-correccion-pintura-1024.webp 1024w, /img/detailing/carfleet-pulido-rupes-correccion-pintura-1600.webp 1600w" sizes="(max-width:700px) 50vw, 33vw" width="1024" height="682" alt="Pulido y corrección de pintura con máquina Rupes en el costado de una Ford F-150" loading="lazy" decoding="async"><figcaption>Corrección de pintura</figcaption></figure>
+      <figure class="ph t4"><img src="/img/detailing/carfleet-aplicacion-gyeon-pure-pintura-1024.webp" srcset="/img/detailing/carfleet-aplicacion-gyeon-pure-pintura-640.webp 640w, /img/detailing/carfleet-aplicacion-gyeon-pure-pintura-1024.webp 1024w, /img/detailing/carfleet-aplicacion-gyeon-pure-pintura-1600.webp 1600w" sizes="(max-width:700px) 50vw, 33vw" width="1024" height="682" alt="Aplicación de Gyeon Pure sobre la pintura de una Ford F-150" loading="lazy" decoding="async"><figcaption>Protección cerámica</figcaption></figure>
+      <figure class="ph t5"><img src="/img/detailing/carfleet-interior-espuma-volante-1024.webp" srcset="/img/detailing/carfleet-interior-espuma-volante-640.webp 640w, /img/detailing/carfleet-interior-espuma-volante-1024.webp 1024w, /img/detailing/carfleet-interior-espuma-volante-1600.webp 1600w" sizes="(max-width:700px) 50vw, 33vw" width="1024" height="682" alt="Limpieza interior con espuma del volante de una Ford F-150" loading="lazy" decoding="async"><figcaption>Interior</figcaption></figure>
+      <figure class="ph t6"><img src="/img/detailing/carfleet-resultado-llanta-cromada-vertical-1024.webp" srcset="/img/detailing/carfleet-resultado-llanta-cromada-vertical-640.webp 480w, /img/detailing/carfleet-resultado-llanta-cromada-vertical-1024.webp 720w, /img/detailing/carfleet-resultado-llanta-cromada-vertical-1600.webp 1100w" sizes="(max-width:700px) 50vw, 33vw" width="720" height="1080" alt="Llanta cromada y neumático BFGoodrich limpios tras el detailing" loading="lazy" decoding="async"><figcaption>Llantas y cromados</figcaption></figure>
+    </div>
+    <div class="det-chips reveal">
+      <span>Corrección de pintura</span><span>Protección cerámica</span><span>Llantas y cromados</span><span>Interior profundo</span><span>Preparación PDI</span>
     </div>
   </div>
 </section>
@@ -660,6 +736,7 @@
     <div class="faq reveal">
       <details open><summary>¿Hacen lavado de camiones a domicilio?<span class="pm"></span></summary><p>Sí. Somos un servicio móvil: vamos donde está tu flota, en toda la Región Metropolitana, en el turno que mejor te acomode.</p></details>
       <details><summary>¿Trabajan de noche o de madrugada?<span class="pm"></span></summary><p>Sí. Nos adaptamos a tus turnos, incluso de madrugada, para no frenar tu operación en ningún momento.</p></details>
+      <details><summary>¿Qué incluye el detailing corporativo?<span class="pm"></span></summary><p>Corrección de pintura, protección cerámica, limpieza de llantas y cromados, y detailing interior. Lo adaptamos a cada vehículo y a la flota de tu empresa. Mira trabajos reales en nuestra página de <a href="/detailing-corporativo" style="color:var(--red);font-weight:600">detailing corporativo</a>.</p></details>
       <details><summary>¿Atienden empresas con flotas grandes?<span class="pm"></span></summary><p>Sí. Diseñamos cada operación a la medida de tu flota, sin importar su tamaño, manteniendo el mismo estándar de calidad en cada vehículo.</p></details>
       <details><summary>¿Ofrecen lavado premium a domicilio para autos particulares?<span class="pm"></span></summary><p>Sí. Además del mundo B2B, ofrecemos limpieza y mini detailing premium a domicilio para autos particulares, ejecutivos y condominios.</p></details>
       <details><summary>¿En qué comunas de Santiago operan?<span class="pm"></span></summary><p>Operamos en toda la Región Metropolitana, a domicilio, donde se encuentre tu flota o vehículo.</p></details>
@@ -710,7 +787,7 @@
         <p>Tu partner en lavado de camiones, detailing corporativo, limpieza premium a domicilio y limpieza industrial para empresas en toda la Región Metropolitana.</p>
       </div>
       <nav class="foot-links">
-        <a href="#servicios">Servicios</a><a href="#partner">Partner</a><a href="#nosotros">Nosotros</a><a href="#clientes">Clientes</a><a href="#innovacion">Innovación</a><a href="#contacto">Contacto</a>
+        <a href="#servicios">Servicios</a><a href="/detailing-corporativo">Detailing</a><a href="#partner">Partner</a><a href="#nosotros">Nosotros</a><a href="#clientes">Clientes</a><a href="#innovacion">Innovación</a><a href="#contacto">Contacto</a>
       </nav>
     </div>
     <div class="foot-bot">
